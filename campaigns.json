@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "name": "winter_offer",
+      "label": "عرض الشتاء - متجر مصري",
+      "platform": "instagram",
+      "keywords": ["سعر", "بكام", "كام", "تفاصيل", "price", "how much", "متاح"],
+      "dm_template": "أهلاً {name} 👋\nشكراً إنك سألت عن عرض الشتاء.\nكل التفاصيل والأسعار هنا: {link}\nلو عندك أي سؤال ابعتلنا هنا وهنرد عليك.",
+      "link": "https://example.com/winter-offer",
+      "cooldown_hours": 72,
+      "max_dms_per_hour": 40,
+      "quiet_hours": ["23:30", "08:30"],
+      "active": true
+    },
+    {
+      "name": "gulf_realestate",
+      "label": "مشروع سكني - الخليج",
+      "platform": "facebook",
+      "keywords": ["سعر", "الاسعار", "كم", "تفاصيل", "الموقع", "مخطط", "price", "details"],
+      "dm_template": "حياك الله {name} 🌿\nشكراً لاهتمامك بمشروعنا. تجد هنا الأسعار والمخططات وموقع المشروع: {link}\nفريق المبيعات جاهز للرد على استفساراتك في أي وقت.",
+      "link": "https://example.com/gulf-project",
+      "cooldown_hours": 168,
+      "max_dms_per_hour": 25,
+      "quiet_hours": null,
+      "active": true
+    },
+    {
+      "name": "clinic_booking",
+      "label": "عيادة أسنان - حجز",
+      "platform": "both",
+      "keywords": ["حجز", "موعد", "كشف", "booking", "appointment"],
+      "dm_template": "أهلاً {name} 👋\nبنرحب بيك في العيادة.\nتحجز موعدك من هنا في دقيقة: {link}\nولو محتاج تتكلم معانا، رد على الرسالة دي.",
+      "link": "https://example.com/clinic-booking",
+      "cooldown_hours": 24,
+      "max_dms_per_hour": 30,
+      "quiet_hours": ["22:00", "09:00"],
+      "active": true
+    }
+  ]
+}
